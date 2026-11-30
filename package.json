@@ -1,0 +1,41 @@
+{
+  "name": "scan-videos",
+  "version": "0.1.0",
+  "description": "CLI that scans a folder tree for video files and estimates their storage weight per minute of runtime.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "scan-videos": "bin/scan-videos.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/scan-videos.js scan",
+    "dev": "tsx watch src/cli.ts",
+    "analyze:results": "node bin/scan-videos.js results",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\""
+  },
+  "keywords": [
+    "video",
+    "storage",
+    "disk-usage",
+    "ffprobe",
+    "cli",
+    "typescript"
+  ],
+  "author": "",
+  "dependencies": {
+    "@inquirer/prompts": "^8.8.1",
+    "colorette": "^2.0.20",
+    "commander": "^14.0.2",
+    "ffprobe-static": "^3.1.0",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
